@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NÉBULA CRÉATION | Expertise Hardware</title>
+    <title>NÉBULA CRÉATION | Informatique et Studio Créatif</title>
     <style>
         body, html {
             margin: 0; padding: 0; height: 100%; width: 100%;
@@ -141,6 +141,11 @@
             .action-zone { grid-template-columns: repeat(4, 1fr); }
             .card img { width: 80px; }
         }
+            .card .studio-icon { width: 180px; height: auto; margin-bottom: 15px; filter: drop-shadow(0 0 10px rgba(0,0,0,.8)); transition: transform .4s ease; }
+        .card:hover .studio-icon { transform: scale(1.05); }
+        .card.studio h3 { color: #d3baff; text-shadow: 0 0 10px #9b64ff; }
+        @media screen and (max-width: 768px) { .card .studio-icon { width: 120px; } }
+        @media screen and (max-height: 500px) and (orientation: landscape) { .card .studio-icon { width: 80px; } }
     </style>
 </head>
 <body>
@@ -168,10 +173,10 @@
                 <p>Hi-Fi, Box & Domotique Pro</p>
             </a>
 
-            <a href="https://luciferium-site.vercel.app/" class="card lucifer" target="_blank">
-                <img src="iluciferium.png" alt="Luciferium">
-                <h3>LUCIFERIUM</h3>
-                <p>Accès Projet & Communauté</p>
+            <a href="studio.html" class="card studio">
+                <svg class="studio-icon" viewBox="0 0 180 180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="studio-core"><stop stop-color="#563f90"/><stop offset="1" stop-color="#11162b"/></radialGradient><linearGradient id="studio-ring" x2="1" y2="1"><stop stop-color="#aeeaff"/><stop offset=".5" stop-color="#b79bff"/><stop offset="1" stop-color="#f263b8"/></linearGradient></defs><ellipse cx="90" cy="90" rx="53" ry="69" fill="#121328" stroke="#1b1935" stroke-width="8"/><ellipse cx="90" cy="90" rx="49" ry="66" fill="url(#studio-core)" stroke="url(#studio-ring)" stroke-width="5"/><ellipse cx="90" cy="90" rx="38" ry="54" fill="none" stroke="#9887d6" stroke-width="1.5"/><path d="M66 70 49 90 66 110 M114 70 131 90 114 110 M100 61 80 119" fill="none" stroke="#c8eaff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M118 33 122 44 133 48 122 52 118 63 114 52 103 48 114 44Z" fill="#fff1d2"/></svg>
+                <h3>STUDIO CRÉATIF</h3>
+                <p>Applications &amp; Projets</p>
             </a>
 
         </div>
